@@ -2,7 +2,7 @@
 
 A Retrieval-Augmented Generation (RAG) application centered on OpenAI API + LangChain + FAISS. It supports PDF/TXT/Markdown and web content, splits content into chunks, embeds them, stores vectors in FAISS, retrieves relevant chunks on query, and generates answers with an LLM.
 
-## ✨ Core Features (RAG-first)
+## ✨ Core Features
 
 - **Content ingestion**:
   - PDF (`PyPDF`)
